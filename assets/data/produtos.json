@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nome": "Carregador Turbo USB-C",
+    "slug": "carregador-turbo-usb-c",
+    "imagem": "assets/images/carregador-turbo-usb-c.webp",
+    "descricao": "Carregador rápido USB-C com alta eficiência para diversos smartphones.",
+    "preco": 45.90
+  },
+  {
+    "id": 2,
+    "nome": "Fone de Ouvido Bluetooth",
+    "slug": "fone-bluetooth",
+    "imagem": "assets/images/fone-de-ouvido-bluetooth.webp",
+    "descricao": "Fone sem fio com excelente qualidade de som e bateria duradoura.",
+    "preco": 59.90
+  },
+  {
+    "id": 3,
+    "nome": "iPhone 11 seminovo",
+    "slug": "iphone-11",
+    "imagem": "assets/images/iphone-11.jpg",
+    "descricao": "Smartphone Apple com ótimo desempenho e câmera de alta qualidade.",
+    "preco": 1800.00
+  },
+  {
+    "id": 4,
+    "nome": "Samsung Galaxy A14 novo",
+    "slug": "samsung-a14",
+    "imagem": "assets/images/samsung-galaxy-a14.webp",
+    "descricao": "Celular com ótimo custo-benefício e bateria de longa duração.",
+    "preco": 899.90
+  },
+  {
+    "id": 5,
+    "nome": "Troca de Bateria",
+    "slug": "troca-bateria",
+    "imagem": "assets/images/troca-de-baterias.jpg",
+    "descricao": "Serviço profissional de troca de bateria para celulares.",
+    "preco": 100.00
+  },
+  {
+    "id": 6,
+    "nome": "Troca de Tela",
+    "slug": "troca-tela",
+    "imagem": "assets/images/troca-de-tela-de-celulares.jpg",
+    "descricao": "Substituição de tela quebrada com garantia de qualidade.",
+    "preco": 250.00
+  },
+  {
+    "id": 7,
+    "nome": "Xiaomi Redmi Note 12 novo",
+    "slug": "redmi-note-12",
+    "imagem": "assets/images/xiaomi-redmi-note-12.webp",
+    "descricao": "Smartphone Xiaomi com ótimo desempenho e preço acessível.",
+    "preco": 1099.90
+  }
+]
